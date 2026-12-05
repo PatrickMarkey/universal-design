@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An introduction to universal design and the ideas behind what it is, why it matters, and how to practice it.">
   <title>Welcome | Universal Design</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Universal Design</h1>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <p class="eyebrow">Final project</p>
+      <h1>Universal Design</h1>
+      <p>Ideas for creating a digital experience that work for more people.</p>
+    </div>
   </header>
 
-  <nav aria-label="Primary navigation">
+  <nav class="primary-nav" aria-label="Primary navigation">
     <ul>
       <li><a href="welcome.html" aria-current="page">Welcome</a></li>
       <li><a href="what.html">What</a></li>
@@ -20,13 +27,29 @@
     </ul>
   </nav>
 
-  <main id="main-content">
-    <h2>Welcome</h2>
-    <p>Explore the what, why, and how of universal design.</p>
+  <main class="main-content" id="main-content">
+    <article class="page-content" aria-labelledby="page-title">
+      <header class="page-heading">
+        <p class="eyebrow">A practical introduction</p>
+        <h2 id="page-title">Design for more people</h2>
+        <p class="lead">Universal design begins by recognizing that people have different ways of seeing, hearing, moving, understanding, and interacting with the world.</p>
+      </header>
+
+      <div class="content-grid">
+        <section class="content-card" aria-labelledby="explore-heading">
+          <h3 id="explore-heading">Explore the guide</h3>
+          <p>Learn what universal design means, why it matters, and how to put inclusive ideas into practice.</p>
+        </section>
+        <section class="content-card" aria-labelledby="goal-heading">
+          <h3 id="goal-heading">The goal</h3>
+          <p>Reduce avoidable barriers from the start, while respecting that people may still need individual accommodations.</p>
+        </section>
+      </div>
+    </article>
   </main>
 
-  <footer>
-    <p>Universal Design Final Project</p>
+  <footer class="site-footer">
+    <p>Universal Design · Final Project</p>
   </footer>
 </body>
 </html>
