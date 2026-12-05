@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>What | Universal Design</title>
+  <meta name="description" content="Learn what universal design means and how it can make digital experiences easier to use for more people.">
+  <title>What Is Universal Design? | Universal Design</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Universal Design</h1>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <p class="eyebrow">Final project</p>
+      <h1>Universal Design</h1>
+      <p>Ideas for creating a digital experience that work for more people.</p>
+    </div>
   </header>
 
-  <nav aria-label="Primary navigation">
+  <nav class="primary-nav" aria-label="Primary navigation">
     <ul>
       <li><a href="welcome.html">Welcome</a></li>
       <li><a href="what.html" aria-current="page">What</a></li>
@@ -20,13 +27,36 @@
     </ul>
   </nav>
 
-  <main id="main-content">
-    <h2>What is universal design?</h2>
-    <p>Universal design means creating products and environments that can be used by as many people as possible, regardless of age, ability, or situation.</p>
+  <main class="main-content" id="main-content">
+    <article class="page-content" aria-labelledby="page-title">
+      <header class="page-heading">
+        <p class="eyebrow">What</p>
+        <h2 id="page-title">What is universal design?</h2>
+        <p class="lead">Universal design is the practice of designing products and environments to be usable by all people, to the greatest extent possible, without requiring separate or specialized solutions.</p>
+      </header>
+
+      <div class="content-grid">
+        <section class="content-card" aria-labelledby="digital-heading">
+          <h3 id="digital-heading">What it means for websites</h3>
+          <p>Plan for people with different abilities, preferences, devices, and situations. A website should be understandable and usable whether someone relies on a mouse, keyboard, touch screen, screen reader, captions, or a combination of tools.</p>
+        </section>
+        <section class="content-card" aria-labelledby="choices-heading">
+          <h3 id="choices-heading">Examples of inclusive choices</h3>
+          <ul>
+            <li>Use headings, landmarks, and labels to make information clear.</li>
+            <li>Provide text alternatives for meaningful images and captions for video.</li>
+            <li>Make controls keyboard-operable and give them a visible focus style.</li>
+            <li>Use readable contrast, plain language, and layouts that adapt to different screens.</li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="takeaway"><strong>Remember:</strong> Designing for a broad range of people from the beginning can remove barriers, but universal design does not replace individual accommodations when they are needed.</p>
+    </article>
   </main>
 
-  <footer>
-    <p>Universal Design Final Project</p>
+  <footer class="site-footer">
+    <p>Universal Design · Final Project</p>
   </footer>
 </body>
 </html>

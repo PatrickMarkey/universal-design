@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Why | Universal Design</title>
+  <meta name="description" content="Explore why universal design matters for participation, independence, usability, and accessibility.">
+  <title>Why Universal Design Matters | Universal Design</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Universal Design</h1>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <p class="eyebrow">Final project</p>
+      <h1>Universal Design</h1>
+      <p>Ideas for creating a digital experience that work for more people.</p>
+    </div>
   </header>
 
-  <nav aria-label="Primary navigation">
+  <nav class="primary-nav" aria-label="Primary navigation">
     <ul>
       <li><a href="welcome.html">Welcome</a></li>
       <li><a href="what.html">What</a></li>
@@ -20,13 +27,32 @@
     </ul>
   </nav>
 
-  <main id="main-content">
-    <h2>Why is universal design important?</h2>
-    <p>Universal design removes barriers and helps more people participate independently, equally, and comfortably.</p>
+  <main class="main-content" id="main-content">
+    <article class="page-content" aria-labelledby="page-title">
+      <header class="page-heading">
+        <p class="eyebrow">Why</p>
+        <h2 id="page-title">Why is universal design important?</h2>
+        <p class="lead">Accessible design helps more people find information, take part, and use services with independence and dignity.</p>
+      </header>
+
+      <div class="content-grid">
+        <section class="content-card" aria-labelledby="participation-heading">
+          <h3 id="participation-heading">It supports participation</h3>
+          <p>The CDC reports that about one in four U.S. adults has a disability. Disability can also be temporary or situational: a person may use a screen reader, have a broken arm, read in bright sunlight, or need captions in a noisy place. Flexible design helps people in all of these situations. Learn more from the <a href="https://www.cdc.gov/disability-and-health/about/index.html">CDC overview of disability and health</a>.</p>
+        </section>
+        <section class="content-card" aria-labelledby="benefits-heading">
+          <h3 id="benefits-heading">It benefits people and organizations</h3>
+          <p>Clear structure, readable text, and predictable controls make a site easier for everyone to use. Inclusive design can help organizations reach more people and reduce barriers that prevent customers, students, or community members from using their services.</p>
+          <p>Accessibility can also be a legal responsibility. Requirements depend on the organization, service, and jurisdiction, so designers should treat accessibility as an essential part of planning rather than an optional final step.</p>
+        </section>
+      </div>
+
+      <p class="takeaway"><strong>Why it matters:</strong> People should not have to struggle, rely on workarounds, or miss out because a design assumed everyone interacts in the same way.</p>
+    </article>
   </main>
 
-  <footer>
-    <p>Universal Design Final Project</p>
+  <footer class="site-footer">
+    <p>Universal Design · Final Project</p>
   </footer>
 </body>
 </html>

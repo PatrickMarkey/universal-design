@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How | Universal Design</title>
+  <meta name="description" content="Practical steps for applying universal design to accessible websites and digital services.">
+  <title>How to Apply Universal Design | Universal Design</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Universal Design</h1>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <p class="eyebrow">Final project</p>
+      <h1>Universal Design</h1>
+      <p>Ideas for creating a digital experience that work for more people.</p>
+    </div>
   </header>
 
-  <nav aria-label="Primary navigation">
+  <nav class="primary-nav" aria-label="Primary navigation">
     <ul>
       <li><a href="welcome.html">Welcome</a></li>
       <li><a href="what.html">What</a></li>
@@ -20,13 +27,43 @@
     </ul>
   </nav>
 
-  <main id="main-content">
-    <h2>How do we apply universal design?</h2>
-    <p>Include people with disabilities in planning, test with assistive technologies, use clear structure and language, and keep interfaces simple and consistent.</p>
+  <main class="main-content" id="main-content">
+    <article class="page-content" aria-labelledby="page-title">
+      <header class="page-heading">
+        <p class="eyebrow">How</p>
+        <h2 id="page-title">How do we apply universal design?</h2>
+        <p class="lead">Start by understanding the people who will use a website, then build, test, and improve it with accessibility in mind.</p>
+      </header>
+
+      <div class="content-grid">
+        <section class="content-card" aria-labelledby="plan-heading">
+          <h3 id="plan-heading">Plan with people</h3>
+          <p>Include people with disabilities early in planning and usability testing. Ask what tasks they need to complete, learn where barriers occur, and use that feedback to guide design decisions.</p>
+        </section>
+        <section class="content-card" aria-labelledby="structure-heading">
+          <h3 id="structure-heading">Build clear structure</h3>
+          <ul>
+            <li>Use semantic HTML, logical heading levels, and descriptive page titles.</li>
+            <li>Write useful alternative text for meaningful images and label form controls.</li>
+            <li>Use clear language, readable contrast, and layouts that work when enlarged or resized.</li>
+          </ul>
+        </section>
+        <section class="content-card" aria-labelledby="interaction-heading">
+          <h3 id="interaction-heading">Support different ways to interact</h3>
+          <p>Make every control operable with a keyboard and show a clear focus indicator. Do not rely on color or sound alone, and provide captions or transcripts for audio and video content.</p>
+        </section>
+        <section class="content-card" aria-labelledby="testing-heading">
+          <h3 id="testing-heading">Test and improve</h3>
+          <p>Check pages with an HTML validator and accessibility tools such as WAVE. Then test with a keyboard, zoom, and screen readers, and ask people with different access needs to try real tasks.</p>
+        </section>
+      </div>
+
+      <p class="takeaway"><strong>Keep improving:</strong> Automated checks can find some issues, but they cannot confirm that a site is understandable and usable in every situation. Combine tools with hands-on testing and feedback.</p>
+    </article>
   </main>
 
-  <footer>
-    <p>Universal Design Final Project</p>
+  <footer class="site-footer">
+    <p>Universal Design · Final Project</p>
   </footer>
 </body>
 </html>
